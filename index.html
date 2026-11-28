@@ -1,0 +1,64 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lernportal · Kl. 7c</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#f2f6f3;color:#1b3040;min-height:100vh;display:flex;flex-direction:column}
+header{background:linear-gradient(125deg,#154d42,#226b50);color:#fff;padding:54px 24px 46px;text-align:center}
+header .logo{font-size:44px;margin-bottom:10px}
+header h1{font-size:34px;letter-spacing:.5px;margin-bottom:8px}
+header p{opacity:.85;font-size:16px}
+main{flex:1;max-width:960px;width:100%;margin:0 auto;padding:44px 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:#fff;border-radius:18px;box-shadow:0 6px 24px rgba(27,48,64,.09);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s;text-decoration:none;color:inherit}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(27,48,64,.16)}
+.card .top{padding:30px 26px 18px;background:linear-gradient(135deg,#1e6a52,#2f8f6a);color:#fff}
+.card .top.bio{background:linear-gradient(135deg,#1e6a52,#2f8f6a)}
+.card .top.geo{background:linear-gradient(135deg,#8a5a1e,#c08a2f)}
+.card .top .emoji{font-size:40px;display:block;margin-bottom:10px}
+.card .top h2{font-size:22px;margin-bottom:4px}
+.card .top .sub{opacity:.85;font-size:14px}
+.card .body{padding:20px 26px;flex:1}
+.card .body p{font-size:14px;line-height:1.55;color:#43596a}
+.card .foot{padding:0 26px 22px}
+.card .btn{display:inline-block;background:#226b50;color:#fff;padding:9px 18px;border-radius:999px;font-size:14px;font-weight:600}
+.soon{opacity:.55}
+.soon:hover{transform:none;box-shadow:0 6px 24px rgba(27,48,64,.09)}
+.soon .top{background:#8fa5ae}
+footer{text-align:center;padding:22px;font-size:13px;color:#7a8b96}
+</style></head><body>
+<header>
+  <div class="logo">📚</div>
+  <h1>Lernportal</h1>
+  <p>Interaktive Lernseiten für die Klassenarbeiten · Kl. 7c</p>
+</header>
+<main>
+  <div class="grid">
+
+    <a class="card" href="./Bio_Uhland_7c/">
+      <div class="top bio"><span class="emoji">🌱</span>
+        <h2>BioLern</h2><div class="sub">Klassenarbeit 1 · Biologie</div></div>
+      <div class="body"><p>Mikroskop, Pflanzen- und Tierzellen, Zellteilung, Organisationsebenen und Fotosynthese — mit Quiz und Bildbeschriftung.</p></div>
+      <div class="foot"><span class="btn">Öffnen →</span></div>
+    </a>
+
+    <a class="card" href="./Geo_Uhland_7c/">
+      <div class="top geo"><span class="emoji">🌴</span>
+        <h2>GeoLern</h2><div class="sub">Klassenarbeit · Erdkunde</div></div>
+      <div class="body"><p>Innere Tropen: Lage, Klima &amp; Klimadiagramm, Wetterablauf, Nährstoffkreislauf, Wanderfeldbau, Yanomami und Regenwaldschutz.</p></div>
+      <div class="foot"><span class="btn">Öffnen →</span></div>
+    </a>
+
+    <!-- Neue Arbeiten: Karte kopieren und href/Titel anpassen -->
+    <div class="card soon">
+      <div class="top"><span class="emoji">📝</span>
+        <h2>Nächste Arbeit</h2><div class="sub">in Vorbereitung</div></div>
+      <div class="body"><p>Hier kommt der nächste Lerntrainer hin — einfach diese Karte kopieren und Link, Fach und Themen anpassen.</p></div>
+      <div class="foot"><span class="btn" style="background:#8fa5ae">Demnächst</span></div>
+    </div>
+
+  </div>
+</main>
+<footer>Lernportal · Offline-HTML-Trainer · Kl. 7c</footer>
+</body></html>
